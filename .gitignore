@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ML model artifacts (keep stress_model/ tracked via explicit allow below)
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Allow tracked model files
+!stress_model/*.joblib
+
+# Data files
+*.csv
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.npy
+*.npz
+
+# Allow tracked CSVs
+!wesad_features_v3.csv
+!stress_model/feature_importance.csv
+
+# WESAD raw data (large binary/sensor files)
+WESAD/
+
+# Logs & outputs
+logs/
+*.log
+*.out
+outputs/
+results/
+
+# Environment variables
+.env
+.env.*
+
+# Temp
+tmp/
+temp/
+*.tmp
